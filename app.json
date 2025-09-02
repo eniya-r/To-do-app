@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "TodoApp",
+    "slug": "expo-todo-ready",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "sdkVersion": "48.0.0",
+    "platforms": [
+      "android",
+      "ios",
+      "web"
+    ],
+    "android": {
+      "package": "com.eniyar.todoapp"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "b43bc7b6-aa3e-4698-b69d-9e68eb7d1436"
+      }
+    }
+  }
+}
